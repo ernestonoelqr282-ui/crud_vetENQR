@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Clientes</title>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Lista de Clientes</h1>
+
+            <!-- Formulario de búsqueda -->
+            <form method="GET" action="">
+                {{ form_busqueda.as_p }}
+                <button type="submit">Buscar</button>
+                <a href="{% url 'cliente_list' %}">Limpiar</a>
+            </form>
+
+            <br><br>
+
+            <table border="1" cellpadding="5">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Apellido</th>
+                        <th>Fecha de Nacimiento</th>
+                        <th colspan="2">Opciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for cliente in clientes %}
+                    <tr>
+                        <td>{{ cliente.nombre }}</td>
+                        <td>{{ cliente.apellidos }}</td>
+                        <td>{{ cliente.fecha_nac }}</td>
+                        <td><a href="{% url 'update_cliente' cliente.pk %}">Editar</a></td>
+                        <td><a href="{% url 'delete_cliente' cliente.pk %}">Eliminar</a></td>
+                    </tr>
+                    {% empty %}
+                    <tr>
+                        <td colspan="5">No hay clientes registrados con ese criterio.</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+
+            <br>
+            <a href="{% url 'create_cliente' %}">Agregar cliente</a> |
+            <!-- PDF con el filtro aplicado -->
+            <a href="{% url 'generar_pdf_cliente' %}?busqueda={{ busqueda_actual }}">Generar PDF</a>
+        </div>
+    </body>
+</html>

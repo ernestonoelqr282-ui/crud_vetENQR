@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eliminar cliente</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Eliminar cliente</h1>
+        <h2>¿Estás seguro de querer eliminar a este cliente?</h2>
+        <p>{{ cliente.nombre }} {{ cliente.apellidos }}</p>
+
+        <form method="POST">
+            {% csrf_token %}
+            <button type="submit">Confirmar</button>
+<a href="{% url 'cliente_list' %}"><button type="button">Cancelar</button></a>
+        </form>
+    </div>
+</body>
+</html>

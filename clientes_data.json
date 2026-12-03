@@ -1,0 +1,47 @@
+[
+{
+    "model": "clientes.cliente",
+    "pk": 2,
+    "fields": {
+        "nombre": "victor",
+        "apellidos": "valdes",
+        "fecha_nac": "2023-12-09"
+    }
+},
+{
+    "model": "clientes.cliente",
+    "pk": 3,
+    "fields": {
+        "nombre": "toñito",
+        "apellidos": "romagnoli",
+        "fecha_nac": "2023-12-09"
+    }
+},
+{
+    "model": "clientes.cliente",
+    "pk": 4,
+    "fields": {
+        "nombre": "sandrito",
+        "apellidos": "romagnoli",
+        "fecha_nac": "2005-06-03"
+    }
+},
+{
+    "model": "clientes.cliente",
+    "pk": 5,
+    "fields": {
+        "nombre": "paquito",
+        "apellidos": "romagnoli",
+        "fecha_nac": "2023-09-08"
+    }
+},
+{
+    "model": "clientes.cliente",
+    "pk": 6,
+    "fields": {
+        "nombre": "paquito",
+        "apellidos": "romagnoli",
+        "fecha_nac": "2023-07-08"
+    }
+}
+]
