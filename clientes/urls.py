@@ -9,8 +9,9 @@ urlpatterns = [
     path('edit/<int:pk>', views.update_cliente, name='update_cliente'),
     path('pdf/', views.generar_pdf_cliente, name='generar_pdf_cliente'),
     
-    #rutas para login
+    
     path('login/', auth_views.LoginView.as_view(), name='login'),
     #path('logout/', views.logout_view, name = 'logout'),
     path('register/', views.register, name='register'),
+    path('', views.index, name='index')
 ]

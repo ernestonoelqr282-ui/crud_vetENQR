@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StarlordMotors</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="boxicons.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    
+</head>
+<body>
+
+<header class="header">
+    <!-- Menú de navegación principal -->
+    <img src="starlord.jpg" width="130" style="vertical-align: middle; mix-blend-mode: multiply;" alt="Logo Starlord Motors">
+    <a href="#" class="logo">starlord motors</a>
+    <div class="menu">
+        <a href="#home">autos</a>
+        <a href="#motos">motos</a>
+        <a href="#redessociales">redes sociales</a>
+        <a href="#contacto">atencion al cliente</a>
+        <a href="#">camionetas</a>
+        <a href="#">accesorios</a>
+    </div>
+    <div class="menu2">
+        <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+        <a href="#"><i class='bx bxl-facebook-square'></i></a>
+        <div class="bx bx-menu" id="menu-icon"></div>
+    </div>
+</header>
+
+<!-- Sección principal -->
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h5 id="typed">encuentra</h5>
+        <h1>tu vehiculo</h1>
+        <h2>con nosotros</h2>
+        <p>
+            encuentra el vehiculo que necesitas con nosotros <br> Conoce
+            que empresas estan contratando ahora mismo
+        </p>
+        <a href="#" class="btn">crea tu cuenta</a>
+    </div>
+</section>
+
+<!-- Sección de los circulos. -->
+<section class="columna" id="motos">
+    <div data-aos="zoom-in-up" class="col-content">
+        <div class="row">
+            <div class="row-img">
+                <img src="img/aut.jpg" alt="auto">
+            </div>
+            <h4>autos mas buscados</h4>
+        </div>
+
+        <div data-aos="zoom-in-up" class="row">
+            <div class="row-img">
+                <img src="img/sol.jpg" alt="solicitudes">
+            </div>
+            <h4>solicitudes</h4>
+        </div>
+
+        <div data-aos="zoom-in-up"class="row">
+            <div class="row-img">
+                <img src="img/star.jpg" alt="recomendaciones">
+            </div>
+            <h4>recomendaciones</h4>
+        </div>
+    </div>
+</section>
+
+<!-- Nueva Sección Aviso -->
+<section class="aviso" id="redessociales">
+    <div class="aviso-img">
+        <img src="img/lambo.jpg" alt="lambo">
+    </div>
+    <div class="aviso-text">
+        <h5>consigue los mejores autos</h5>
+        <h2>en Starlord Motors</h2>
+        <p>la venta de autos de lujo es la mejor</p>
+        <a href="#" class="btn">ver mas</a>
+    </div>
+</section>
+
+<!-- Sección de contacto -->
+<section class="contacto" id="contacto">
+    <h2>Contacto</h2>
+    <form id="formContacto" novalidate>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre">
+
+        <label for="correo">Correo electrónico</label>
+        <input type="text" id="correo" name="correo">
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5"></textarea>
+
+        <p id="resultado"></p>
+        <button type="submit" class="btn">Enviar</button>
+    </form>
+</section>
+
+<section>
+<!-- Slider main container -->
+<div class="categorias">
+<div class="swiper">
+<!-- Additional required wrapper -->
+<div class="swiper-wrapper">
+    <!-- Slides -->
+    <div class="swiper-slide">
+        <article class="categoria-empleo">
+            <img class="cat-empleo-imagen" src="img/autotote.jpeg">
+            <div class="categoria-empleo-content">
+                <h3>motos</h3>
+                <p>Conoce las motos que tenemos para ti</p>
+                <a href="" class="categoria-empleo-link">explorar motos</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="swiper-slide">
+        <article class="categoria-empleo">
+            <img class="cat-empleo-imagen" src="img/orange.jpeg">
+            <div class="categoria-empleo-content">
+                <h3>camionetas</h3>
+                <p>Conoce las camionetas que tenemos para ti</p>
+                <a href="" class="categoria-empleo-link">explorar camionetas</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="swiper-slide">
+        <article class="categoria-empleo">
+            <img class="cat-empleo-imagen" src="img/pro.jpeg">
+            <div class="categoria-empleo-content">
+                <h3>accesorios</h3>
+                <p>Conoce los accesorios que tenemos para ti</p>
+                <a href="" class="categoria-empleo-link">explorar accesorios</a>
+            </div>
+        </article>
+    </div>
+</div>
+<!-- If we need pagination -->
+<div class="swiper-pagination"></div>
+
+
+
+<!-- If we need scrollbar -->
+<div class="swiper-scrollbar"></div>
+</div>
+<!-- If we need navigation buttons -->
+<div class="swiper-button-prev"></div>
+<div class="swiper-button-next"></div>
+</div>
+</section>
+<script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+<script src="script.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init();
+</script>
+</body>
+</html>

@@ -6,13 +6,17 @@ The `urlpatterns` list routes URLs to views. For more information please see:
 """
 from django.contrib import admin
 from django.urls import path, include
-from django.views.generic import RedirectView  # <-- Importamos esto para la redirección
+from django.views.generic import RedirectView
+from django.shortcuts import render
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     
-    # Si entran a la raíz (la URL vacía), los manda a /clientes/
+    
     path('', RedirectView.as_view(url='/clientes/', permanent=True)),
     
     path('clientes/', include('clientes.urls')),
 ]
+
+def index(request):
+    return render(request, 'clientes/indexENQR.html')
