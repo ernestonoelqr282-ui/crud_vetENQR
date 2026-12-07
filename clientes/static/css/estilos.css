@@ -4,7 +4,7 @@
 
 @font-face {
     font-family: 'ops';
-    src: url('fonts/BlackOpsOne-Regular.ttf');
+    src: url('/static/fonts/BlackOpsOne-Regular.ttf'); /* <-- Corregido */
     font-style: normal;
     font-weight: bold;
 }
@@ -85,10 +85,6 @@ nav {
 
 section {
     padding: 70px 15% 60px;
-    /*
-    padding 70px; aplica a los 4 lados
-    padding 70px 15%; aplica arriba y abajo, 15% a los lados
-    */
 }
 
 .hero {
@@ -98,15 +94,14 @@ section {
         rgba(137, 41, 73, 0.7),
         rgba(67, 106, 172, 0.7),
         rgba(67, 183, 184, 0.7)
-    ), url("img/lambo2.jpg");
+    ), url("/static/img/lambo2.jpg"); /* <-- Corregido */
     background-size: cover;
     background-position: center;
     color: #000000;
     text-align: center;
-
-    display: flex;               /* por defecto la dirección es horizontal */
-    justify-content: flex-start; /* alinea el eje principal */
-    align-items: center;         /* alinea el eje transversal */
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
 }
 
 .hero-text h1 {
