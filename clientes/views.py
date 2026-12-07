@@ -7,6 +7,7 @@ from .models import Cliente
 from .forms import ClienteForm, RegistroForm, BusquedaClienteForm  # <-- OJO: Agregamos BusquedaClienteForm
 import datetime
 from django.contrib.auth.decorators import login_required
+from django.shortcuts import render
 
 
 @login_required
@@ -130,3 +131,7 @@ def register(request):
     else:
         form = RegistroForm()
     return render(request, 'registration/register.html', {'form': form})
+
+
+def index(request):
+    return render(request, 'clientes/indexENQR.html')
