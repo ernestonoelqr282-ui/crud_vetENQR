@@ -1,11 +1,13 @@
 <!DOCTYPE html>
+{% load static %}
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>StarlordMotors</title>
-    <link rel="stylesheet" href="estilos.css">
-    <link rel="stylesheet" href="boxicons.min.css">
+    <!-- Rutas de CSS actualizadas -->
+    <link rel="stylesheet" href="{% static 'css/estilos.css' %}">
+    <link rel="stylesheet" href="{% static 'css/boxicons.min.css' %}">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
     
@@ -14,7 +16,8 @@
 
 <header class="header">
     <!-- Menú de navegación principal -->
-    <img src="starlord.jpg" width="130" style="vertical-align: middle; mix-blend-mode: multiply;" alt="Logo Starlord Motors">
+    <!-- Imagen del logo actualizada -->
+    <img src="{% static 'img/starlord.jpg' %}" width="130" style="vertical-align: middle; mix-blend-mode: multiply;" alt="Logo Starlord Motors">
     <a href="#" class="logo">starlord motors</a>
     <div class="menu">
         <a href="#home">autos</a>
@@ -50,21 +53,21 @@
     <div data-aos="zoom-in-up" class="col-content">
         <div class="row">
             <div class="row-img">
-                <img src="img/aut.jpg" alt="auto">
+                <img src="{% static 'img/aut.jpg' %}" alt="auto">
             </div>
             <h4>autos mas buscados</h4>
         </div>
 
         <div data-aos="zoom-in-up" class="row">
             <div class="row-img">
-                <img src="img/sol.jpg" alt="solicitudes">
+                <img src="{% static 'img/sol.jpg' %}" alt="solicitudes">
             </div>
             <h4>solicitudes</h4>
         </div>
 
         <div data-aos="zoom-in-up"class="row">
             <div class="row-img">
-                <img src="img/star.jpg" alt="recomendaciones">
+                <img src="{% static 'img/star.jpg' %}" alt="recomendaciones">
             </div>
             <h4>recomendaciones</h4>
         </div>
@@ -74,7 +77,7 @@
 <!-- Nueva Sección Aviso -->
 <section class="aviso" id="redessociales">
     <div class="aviso-img">
-        <img src="img/lambo.jpg" alt="lambo">
+        <img src="{% static 'img/lambo.jpg' %}" alt="lambo">
     </div>
     <div class="aviso-text">
         <h5>consigue los mejores autos</h5>
@@ -111,7 +114,7 @@
     <!-- Slides -->
     <div class="swiper-slide">
         <article class="categoria-empleo">
-            <img class="cat-empleo-imagen" src="img/autotote.jpeg">
+            <img class="cat-empleo-imagen" src="{% static 'img/autotote.jpeg' %}">
             <div class="categoria-empleo-content">
                 <h3>motos</h3>
                 <p>Conoce las motos que tenemos para ti</p>
@@ -122,7 +125,7 @@
 
     <div class="swiper-slide">
         <article class="categoria-empleo">
-            <img class="cat-empleo-imagen" src="img/orange.jpeg">
+            <img class="cat-empleo-imagen" src="{% static 'img/orange.jpeg' %}">
             <div class="categoria-empleo-content">
                 <h3>camionetas</h3>
                 <p>Conoce las camionetas que tenemos para ti</p>
@@ -133,7 +136,7 @@
 
     <div class="swiper-slide">
         <article class="categoria-empleo">
-            <img class="cat-empleo-imagen" src="img/pro.jpeg">
+            <img class="cat-empleo-imagen" src="{% static 'img/pro.jpeg' %}">
             <div class="categoria-empleo-content">
                 <h3>accesorios</h3>
                 <p>Conoce los accesorios que tenemos para ti</p>
@@ -158,7 +161,8 @@
 <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 
-<script src="script.js"></script>
+<!-- Ruta del JS actualizada -->
+<script src="{% static 'js/script.js' %}"></script>
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script>
 AOS.init();
